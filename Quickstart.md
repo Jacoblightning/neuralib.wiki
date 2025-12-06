@@ -65,4 +65,4 @@ network.activate(&[1.0, 1.0]) // Should return Ok([0.0])
 
 If this returns the correct values, then you're all set.
 
-For more, head over to [advanced concepts](advanced).
+For more, head over to [advanced concepts](https://github.com/Jacoblightning/neuralib/wiki/Advenced-Concepts).
