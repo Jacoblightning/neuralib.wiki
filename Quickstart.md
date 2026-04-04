@@ -19,7 +19,7 @@ use neuralib::{network::NeuralNetwork, activation::Activation, training::DataVal
 Now, create a simple neural network.
 In this example, we will have 2 input, 2 hidden, and 1 output layer:
 ```rust
-let mut network = NeuralNetwork::new(&[2, 1], 2, vec![Activation::Sigmoid, Activation::Sigmoid]).unwrap();
+let mut network = NeuralNetwork::new(&[2, 2, 1], vec![Activation::Sigmoid, Activation::Sigmoid]).unwrap();
 ```
 
 # Supplying data
