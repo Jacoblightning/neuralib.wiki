@@ -41,7 +41,7 @@ This would be considered one epoch
 
 ## More training
 This is great but we want to train until it's good enough. For this, we can use code like the following.
-This should take around half a second on modern computers:
+This shouldn't take too long on modern computers (but know that it is random):
 
 ```rust
 let mut loss = 1.0;
